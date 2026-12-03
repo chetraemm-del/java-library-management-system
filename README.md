@@ -122,7 +122,7 @@ The project follows a layered architecture to separate responsibilities and keep
 1. Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/chetraemm-del/java-library-management-system.git
 ```
 
 2. Open the project in IntelliJ IDEA.
