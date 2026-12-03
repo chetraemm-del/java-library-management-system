@@ -1,0 +1,49 @@
+[ {
+  "id" : 1,
+  "bookId" : 1,
+  "memberId" : 1,
+  "borrowedAt" : [ 2026, 11, 25 ],
+  "returnedAt" : null
+}, {
+  "id" : 2,
+  "bookId" : 3,
+  "memberId" : 1,
+  "borrowedAt" : [ 2026, 11, 26 ],
+  "returnedAt" : null
+}, {
+  "id" : 3,
+  "bookId" : 2,
+  "memberId" : 2,
+  "borrowedAt" : [ 2026, 11, 20 ],
+  "returnedAt" : [ 2026, 11, 23 ]
+}, {
+  "id" : 4,
+  "bookId" : 6,
+  "memberId" : 2,
+  "borrowedAt" : [ 2026, 11, 28 ],
+  "returnedAt" : null
+}, {
+  "id" : 5,
+  "bookId" : 4,
+  "memberId" : 3,
+  "borrowedAt" : [ 2026, 11, 15 ],
+  "returnedAt" : [ 2026, 11, 18 ]
+}, {
+  "id" : 6,
+  "bookId" : 5,
+  "memberId" : 4,
+  "borrowedAt" : [ 2026, 11, 19 ],
+  "returnedAt" : [ 2026, 11, 21 ]
+}, {
+  "id" : 7,
+  "bookId" : 7,
+  "memberId" : 5,
+  "borrowedAt" : [ 2026, 11, 22 ],
+  "returnedAt" : [ 2026, 11, 24 ]
+}, {
+  "id" : 8,
+  "bookId" : 9,
+  "memberId" : 6,
+  "borrowedAt" : [ 2026, 12, 3 ],
+  "returnedAt" : [ 2026, 12, 3 ]
+} ]

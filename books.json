@@ -1,0 +1,46 @@
+[ {
+  "id" : 1,
+  "title" : "Clean Code",
+  "author" : "Robert C. Martin",
+  "available" : false
+}, {
+  "id" : 2,
+  "title" : "Atomic Habits",
+  "author" : "James Clear",
+  "available" : true
+}, {
+  "id" : 3,
+  "title" : "The Pragmatic Programmer",
+  "author" : "David Thomas",
+  "available" : false
+}, {
+  "id" : 4,
+  "title" : "Rich Dad Poor Dad",
+  "author" : "Robert Kiyosaki",
+  "available" : true
+}, {
+  "id" : 5,
+  "title" : "The Alchemist",
+  "author" : "Paulo Coelho",
+  "available" : true
+}, {
+  "id" : 6,
+  "title" : "Deep Work",
+  "author" : "Cal Newport",
+  "available" : false
+}, {
+  "id" : 7,
+  "title" : "Effective Java",
+  "author" : "Joshua Bloch",
+  "available" : true
+}, {
+  "id" : 8,
+  "title" : "Think and Grow Rich",
+  "author" : "Napoleon Hill",
+  "available" : true
+}, {
+  "id" : 9,
+  "title" : "One piece",
+  "author" : "Oda",
+  "available" : true
+} ]

@@ -1,0 +1,31 @@
+[ {
+  "id" : 1,
+  "name" : "Chetra",
+  "email" : "chetra@gmail.com",
+  "borrowedBookIds" : [ 1, 3 ]
+}, {
+  "id" : 2,
+  "name" : "Dara",
+  "email" : "dara@gmail.com",
+  "borrowedBookIds" : [ 6 ]
+}, {
+  "id" : 3,
+  "name" : "Sopheak",
+  "email" : "sopheak@gmail.com",
+  "borrowedBookIds" : [ ]
+}, {
+  "id" : 4,
+  "name" : "Vicheka",
+  "email" : "vicheka@gmail.com",
+  "borrowedBookIds" : [ ]
+}, {
+  "id" : 5,
+  "name" : "Rith",
+  "email" : "rith@gmail.com",
+  "borrowedBookIds" : [ ]
+}, {
+  "id" : 6,
+  "name" : "Mesa",
+  "email" : "mesa@gmail.com",
+  "borrowedBookIds" : [ ]
+} ]
