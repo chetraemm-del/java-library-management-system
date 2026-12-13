@@ -334,5 +334,6 @@ public class LibraryApp {
         System.out.println("10. Remove Book");
         System.out.println("11. Remove Member");
         System.out.println("0. Exit");
+        System.out.println("=========================================");
     }
 }
